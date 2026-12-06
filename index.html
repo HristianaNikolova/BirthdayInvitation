@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Invitation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="invitation">
+
+        <div class="decoration decoration-one"></div>
+        <div class="decoration decoration-two"></div>
+
+        <section class="screen welcome-screen active">
+
+            <p class="subtitle">A SPECIAL INVITATION</p>
+
+            <div class="line"></div>
+
+            <h1>YOU'RE INVITED</h1>
+
+            <p class="description">
+                Something special is coming...
+            </p>
+
+            <button class="open-button next-button">
+                 OPEN INVITATION
+            </button>
+
+            <p class="footer-text">
+                AN EVENT TO REMEMBER
+            </p>
+
+        </section>
+
+
+        <!-- SCREEN 2 - INVITATION -->
+        <section class="screen invitation-details">
+
+            <p class="subtitle">THE CELEBRATION</p>
+
+            <div class="line"></div>
+
+            <h1>LET'S CELEBRATE</h1>
+
+            <p class="description">
+                A special day deserves a special celebration.
+            </p>
+
+            <div class="event-card">
+                <p>YOU ARE INVITED TO</p>
+                <h2>Birthday Party</h2>
+                <p class="event-date">Як гърмеж!</p>
+            </div>
+
+            <div class="navigation">
+                <button class="nav-button back-button">← BACK</button>
+                <span class="page-number">02 / 04</span>
+                <button class="nav-button next-button">NEXT →</button>
+            </div>
+
+        </section>
+
+<!-- SCREEN 3 - EVENT DETAILS -->
+
+<section class="screen details-screen">
+
+    <p class="subtitle">EVERYTHING YOU NEED TO KNOW</p>
+
+    <div class="line"></div>
+
+    <h1>THE DETAILS</h1>
+
+    <p class="description">
+        Here is everything you need to know about the celebration.
+    </p>
+
+    <div class="details-container">
+
+        <div class="detail-card">
+            <span class="detail-icon">✧</span>
+            <h3>DATE</h3>
+            <p>28 / 12 / 2026</p>
+        </div>
+
+        <div class="detail-card">
+            <span class="detail-icon">◷</span>
+            <h3>TIME</h3>
+            <p>19:00 </p>
+        </div>
+
+        <div class="detail-card">
+            <span class="detail-icon">⌖</span>
+            <h3>LOCATION</h3>
+            <p>Вкъщи (Георги Раковски 89)</p>
+        </div>
+
+    </div>
+
+    <div class="navigation">
+        <button class="nav-button back-button">← BACK</button>
+
+        <span class="page-number">03 / 04</span>
+
+        <button class="nav-button next-button">NEXT →</button>
+    </div>
+
+</section>
+
+<!-- SCREEN 4 - RSVP -->
+
+<section class="screen rsvp-screen">
+
+    <p class="subtitle">WE WOULD LOVE TO SEE YOU</p>
+
+    <div class="line"></div>
+
+    <p class="description">
+        Please let us know if you can join us.
+    </p>
+
+    <form id="rsvpForm" class="rsvp-form">
+
+        <div class="form-group">
+            <label for="guestName">YOUR NAME</label>
+            <input
+                type="text"
+                id="guestName"
+                name="guestName"
+                placeholder="Enter your name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label>Ще присъстваш ли?</label>
+
+            <div class="radio-options">
+                <label class="choice">
+                    <input type="radio" name="attendance" value="Yes" required>
+                    <span>Да</span>
+                </label>
+
+                <label class="choice">
+                    <input type="radio" name="attendance" value="No">
+                    <span>Не</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Предпочитания за пиене?</label>
+
+            <div class="drink-options">
+                
+                <label class="choice">
+                    <input type="checkbox" name="drinks" value="Сок портокал">
+                    <span>Сок портокал</span>
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="drinks" value="Сок ябълка">
+                    <span>Сок ябълка</span>
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="drinks" value="Сок праскова">
+                    <span>Сок праскова</span>
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="drinks" value="Кола">
+                    <span>Кола</span>
+                </label>
+                <label class="choice">
+                    <input type="checkbox" name="drinks" value="Кола без захър">
+                    <span>Кола без захър</span>
+                </label>
+                <label class="choice">
+                    <input type="checkbox" name="drinks" value="Фанта">
+                    <span>Фанта</span>
+                </label>
+                <label class="choice">
+                    <input type="checkbox" name="drinks" value="Студен чай">
+                    <span>Студен чай</span>
+                </label>
+            </div>
+        </div>
+
+        <button type="submit" class="submit-button">
+            SEND RSVP
+        </button>
+
+    </form>
+
+    <div id="rsvpSuccess" class="rsvp-success" hidden>
+        <h2>Благодаря</h2>
+    </div>
+
+    <div class="navigation">
+        <button type="button" class="nav-button back-button">
+            ← BACK
+        </button>
+
+        <span class="page-number">04 / 04</span>
+    </div>
+
+</section>
+
+
+    </main>
+    <script src="js/navigation.js"></script>
+<script type="module" src="js/rsvp.js"></script>
+    
+</body>
+</html>
